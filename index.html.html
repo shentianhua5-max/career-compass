@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f7f3ed">
+<title>职业MBTI · Career Compass</title>
+<style>
+:root{--bg:#f7f3ed;--paper:#fffdfa;--ink:#28243a;--muted:#777286;--purple:#8d79bd;--purple2:#eee8f8;--line:#e9e3ed;--green:#557d68;--orange:#bd8050;--shadow:0 14px 40px #382b5010}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}button,input,select{font:inherit}button{cursor:pointer;border:0}.wrap{max-width:960px;margin:auto;padding:22px 18px 60px}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px}.brand{font-weight:850;letter-spacing:.02em}.brand small{display:block;color:var(--muted);font-size:11px;font-weight:500;letter-spacing:.16em}.pill{background:var(--purple2);color:#67538e;border-radius:30px;padding:6px 11px;font-size:12px}.hero{background:linear-gradient(135deg,#29243c,#514466);color:white;border-radius:28px;padding:38px;position:relative;overflow:hidden;box-shadow:var(--shadow)}.hero:after{content:"";position:absolute;width:300px;height:300px;border-radius:50%;background:#b6a3dc22;right:-80px;top:-130px}.hero h1{font-size:clamp(34px,6vw,58px);line-height:1.12;margin:14px 0}.hero p{color:#e2ddeb;max-width:570px}.hero .eyebrow{color:#d7c8f2;font-size:12px;letter-spacing:.2em}.btn{padding:13px 20px;border-radius:14px;background:var(--purple);color:white;font-weight:700;box-shadow:0 7px 18px #8069ae30}.btn.secondary{background:var(--purple2);color:#5f4c84;box-shadow:none}.btn.ghost{background:transparent;color:var(--muted);box-shadow:none}.btn:disabled{opacity:.4;cursor:not-allowed}.hero .btn{background:#e8ddff;color:#33284c;margin-top:12px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}.tile,.panel,.question{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow)}.tile b{display:block;font-size:19px;margin:5px 0}.tile span,.muted{color:var(--muted);font-size:13px}.section-title{font-size:22px;margin:28px 0 12px}.steps{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0}.step{padding:7px 12px;border-radius:30px;background:#eeeaf0;color:#817b8d;font-size:12px}.step.active{background:#ded3f2;color:#574579}.hidden{display:none!important}.formgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.field label{display:block;font-size:13px;color:var(--muted);margin:0 0 6px}.field input,.field select{width:100%;padding:12px;border:1px solid var(--line);border-radius:12px;background:white;color:var(--ink)}.actions{display:flex;justify-content:space-between;gap:10px;margin-top:22px}.progress{height:7px;background:#eee9f1;border-radius:20px;overflow:hidden;margin:12px 0 20px}.progress i{display:block;height:100%;background:var(--purple);width:0;transition:.2s}.qnum{font-size:12px;color:var(--purple);font-weight:800;letter-spacing:.1em}.question h2{font-size:23px;line-height:1.4;margin:10px 0 20px}.opts{display:grid;gap:10px}.opt{border:1px solid var(--line);border-radius:14px;background:#fff;padding:13px 15px;text-align:left;color:var(--ink);transition:.15s}.opt:hover{border-color:#b9a8d8;background:#faf7ff}.opt.selected{border:2px solid var(--purple);background:#f2edfa;padding:12px 14px}.opt small{display:block;color:var(--muted);margin-top:3px}.resulthead{background:linear-gradient(135deg,#eee8f8,#f9f3eb);border-radius:24px;padding:28px}.typecode{font-size:12px;letter-spacing:.18em;color:#725d98;font-weight:800}.typehead{font-size:clamp(30px,5vw,44px);margin:5px 0}.score{font-size:38px;font-weight:850;color:#6b5794}.bars{display:grid;gap:12px;margin-top:18px}.barrow{display:grid;grid-template-columns:110px 1fr 42px;align-items:center;gap:10px;font-size:13px}.bar{height:9px;background:#ece7ef;border-radius:20px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,#a18cc9,#6e9b83);border-radius:20px}.career{border:1px solid var(--line);border-radius:18px;padding:18px;margin:12px 0;background:#fff}.career h3{margin:5px 0}.career .meta{font-size:12px;color:var(--muted)}.tag{display:inline-block;background:#f0edf5;color:#665681;padding:4px 8px;border-radius:20px;font-size:11px;margin:3px 4px 3px 0}.careergrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}.mini{background:#faf8f5;border-radius:12px;padding:11px;font-size:13px}.mini b{display:block;font-size:11px;color:var(--muted);margin-bottom:4px}.notice{background:#fff7e9;border:1px solid #f1e1c7;color:#765c3b;border-radius:13px;padding:12px;font-size:12px;margin:14px 0}.footer{font-size:12px;color:var(--muted);text-align:center;margin-top:30px}.typegrid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.typeitem{background:white;border:1px solid var(--line);border-radius:14px;padding:12px}.typeitem b{display:block;color:#65518a}.typeitem span{font-size:12px;color:var(--muted)}.report-actions{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+@media(max-width:650px){.wrap{padding:14px 13px 42px}.hero{padding:27px 22px;border-radius:22px}.grid{grid-template-columns:1fr}.formgrid{grid-template-columns:1fr}.tile{padding:16px}.panel,.question{padding:17px}.careergrid{grid-template-columns:1fr}.typegrid{grid-template-columns:repeat(2,1fr)}.barrow{grid-template-columns:90px 1fr 35px}.top{margin-bottom:16px}}
+@media print{body{background:white}.wrap{max-width:none;padding:0}.top,.report-actions,.footer,.no-print{display:none!important}.panel,.career{box-shadow:none;break-inside:avoid}.resulthead{print-color-adjust:exact}}
+</style></head>
+<body><main class="wrap">
+<header class="top"><div class="brand">CAREER COMPASS <small>职业MBTI · 找到你的下一份工作</small></div><span class="pill">职业探索工具 · Beta</span></header>
+
+<section id="home">
+<div class="hero"><div class="eyebrow">KNOW YOUR WORK DNA</div><h1>别再盲目投简历。<br>先找到适合你的职业路线。</h1><p>用40道工作情境题，结合你的学历、经验与目标城市，生成专属工作风格画像，并推荐三条现实可行的职业方向。</p><button class="btn" onclick="showProfile()">开始职业探索 →</button></div>
+<div class="grid"><div class="tile">✦ <b>40道情境题</b><span>不问你像谁，观察你怎么工作。</span></div><div class="tile">◎ <b>16种工作原型</b><span>原创职业风格命名，不复刻传统MBTI。</span></div><div class="tile">↗ <b>三份职业建议</b><span>综合适配、入行可行性与成长潜力。</span></div></div>
+<h2 class="section-title">它会给你什么？</h2><div class="panel"><div class="grid" style="margin:0"><div><b>工作风格画像</b><p class="muted">识别你的优势、能量来源和容易消耗的工作环境。</p></div><div><b>三条职业路线</b><p class="muted">最适合、较容易入行、值得长期培养。</p></div><div><b>行动计划</b><p class="muted">明确技能补齐方向、简历关键词和30天行动。</p></div></div></div>
+<div class="notice">重要说明：本工具用于职业探索，不是心理诊断，也不以性格决定职业。岗位薪资与招聘要求必须以具体招聘信息为准；当前离线版本不会编造城市薪资或假装已接入实时招聘数据。</div>
+<h2 class="section-title">16种原创工作原型</h2><div class="typegrid" id="typePreview"></div>
+</section>
+
+<section id="profile" class="hidden">
+<div class="steps"><span class="step active">01 个人情况</span><span class="step">02 工作测评</span><span class="step">03 职业报告</span></div>
+<div class="panel"><h2>先认识你的现实起点</h2><p class="muted">这些信息会影响岗位可进入性，不会用于给你贴标签。</p>
+<div class="formgrid">
+<div class="field"><label>你的学历</label><select id="edu"><option>初中及以下</option><option>高中</option><option>中专 / 职高</option><option>大专</option><option selected>本科</option><option>硕士</option><option>博士</option></select></div>
+<div class="field"><label>专业方向</label><select id="major"><option>不限 / 暂不明确</option><option>文史哲 / 语言</option><option>经管 / 商科</option><option>计算机 / 数学 / 数据</option><option>工程 / 制造</option><option>医学 / 生物 / 健康</option><option>艺术 / 设计 / 传媒</option><option>教育 / 法律 / 公共管理</option><option>其他专业</option></select></div>
+<div class="field"><label>目标城市</label><select id="city"><option>上海</option><option>北京</option><option>深圳</option><option>广州</option><option>杭州</option><option>成都</option><option>南京</option><option>苏州</option><option>武汉</option><option>重庆</option><option>其他城市</option></select></div>
+<div class="field"><label>工作经验</label><select id="exp"><option value="0">无经验 / 应届生</option><option value="1">不足1年</option><option value="2">1-3年</option><option value="3">3-5年</option><option value="4">5年以上</option></select></div>
+<div class="field"><label>当前状态</label><select id="status"><option>在校 / 应届毕业</option><option>待业求职</option><option>在职，考虑机会</option><option>准备转行</option></select></div>
+<div class="field"><label>期望月薪（税前，元）</label><input id="salary" type="number" min="0" placeholder="例如：8000（可不填）"></div>
+<div class="field"><label>专业技能 / 证书（选填）</label><input id="skills" placeholder="例如：Excel、英语、会计证"></div>
+<div class="field"><label>你最看重什么</label><select id="priority"><option>综合平衡</option><option>收入增长</option><option>稳定性</option><option>快速就业</option><option>长期成长</option><option>自由与灵活</option></select></div>
+</div><div class="actions"><button class="btn ghost" onclick="goHome()">返回</button><button class="btn" onclick="startQuiz()">开始40道测评 →</button></div></div>
+</section>
+
+<section id="quiz" class="hidden">
+<div class="steps"><span class="step">01 个人情况</span><span class="step active">02 工作测评</span><span class="step">03 职业报告</span></div>
+<div class="panel"><div style="display:flex;justify-content:space-between"><b>发现你的工作方式</b><span class="muted" id="counter">1 / 40</span></div><div class="progress"><i id="progress"></i></div><div class="question"><div class="qnum" id="qnum">QUESTION 01</div><h2 id="qtitle"></h2><div class="opts" id="options"></div></div><div class="actions"><button class="btn secondary" onclick="prevQ()" id="prev">上一题</button><button class="btn" onclick="nextQ()" id="next" disabled>下一题 →</button></div></div>
+<p class="muted">请选择更接近你在真实工作中的自然反应，而不是你认为“应该”选择的答案。</p>
+</section>
+
+<section id="report" class="hidden">
+<div class="steps"><span class="step">01 个人情况</span><span class="step">02 工作测评</span><span class="step active">03 职业报告</span></div>
+<div id="reportContent"></div>
+<div class="report-actions"><button class="btn" onclick="window.print()">打印 / 保存PDF</button><button class="btn secondary" onclick="shareReport()">分享报告</button><button class="btn secondary" onclick="restart()">重新测试</button></div>
+</section>
+<footer class="footer">CAREER COMPASS · 认识自己，也认识真实的就业市场。<br>离线演示版 · 本地保存 · 不收集或上传个人资料</footer>
+</main>
+<script>
+const axes=[
+ {name:"人际能量",a:"连接驱动",b:"专注驱动",aDesc:"从交流、协作和关系建立中获得动力",bDesc:"从独立思考、深度专注和自主完成中获得动力"},
+ {name:"问题路径",a:"创想驱动",b:"精进驱动",aDesc:"喜欢探索新方法、提出创意、打开可能性",bDesc:"喜欢拆解流程、优化细节、把事情做扎实"},
+ {name:"影响方式",a:"推动驱动",b:"支持驱动",aDesc:"愿意承担责任、推动决策、影响结果",bDesc:"擅长倾听、协调资源、帮助他人成功"},
+ {name:"行动节奏",a:"探索驱动",b:"交付驱动",aDesc:"偏好变化、试验、弹性安排",bDesc:"偏好目标清晰、计划明确、按时交付"}
+];
+// Original archetype names: keyed by four binary choices (0=A,1=B)
+const archetypes={
+"0000":["Social Maven","社交策动家","你擅长快速建立连接、捕捉机会，并在变化中推动人和资源向前。","客户开发、商务拓展、品牌合作、活动策划","主动沟通、机会识别、关系经营","过度追逐新机会，需建立跟进和复盘机制。"],
+"0001":["Growth Captain","增长领航员","你善于连接人群，也愿意把目标拆成行动，持续推动结果。","销售管理、渠道运营、市场增长、项目协调","目标管理、谈判、数据复盘","避免只盯结果，补足流程与团队培养。"],
+"0010":["People Spark","人际点火者","你能激活团队氛围，善于鼓励、协调并让合作发生。","招聘顾问、培训助理、客户成功、社群运营","倾听、表达、冲突协调","建立边界，避免承担过多情绪劳动。"],
+"0011":["Community Anchor","社群稳场者","你擅长维护关系与稳定交付，让人和项目长期运转。","客户服务、会员运营、员工关系、项目支持","服务意识、流程执行、关系维护","练习主动提出改进，而不只是响应需求。"],
+"0100":["Deal Architect","商业破局者","你能从交流中发现需求，并提出新方案推动合作。","解决方案销售、商务咨询、产品营销、渠道拓展","需求挖掘、方案表达、商业判断","要用数据验证创意，避免承诺超过交付能力。"],
+"0101":["Launch Producer","项目发起人","你喜欢把想法变成项目，并在推进中不断试错和调整。","项目专员、活动制作、产品运营、创业团队岗位","项目推进、跨部门沟通、快速学习","增强时间管理和风险预判。"],
+"0110":["Culture Catalyst","文化催化师","你通过理解他人和提出新点子，帮助团队找到更好的合作方式。","雇主品牌、内容策划、学习发展、组织活动","共情、创意表达、组织协调","补充商业指标意识，证明活动带来的价值。"],
+"0111":["Experience Curator","体验策展人","你重视人的体验，也能把细节安排妥当，创造稳定而有温度的服务。","用户运营、体验运营、会务项目、服务设计助理","用户洞察、流程设计、执行","不要只追求体验感，也要关注成本和效率。"],
+"1000":["Insight Scout","洞察侦察员","你倾向独立研究并探索新路径，擅长从复杂信息中发现线索。","市场研究、行业研究助理、用户研究助理、内容研究","信息检索、分析表达、研究设计","避免长期停留在研究，练习把结论转成行动。"],
+"1001":["Product Pathfinder","产品探路者","你能独立探索问题，并把模糊需求转化为清晰的推进路线。","产品助理、业务分析助理、产品运营、项目助理","需求分析、逻辑表达、文档能力","加强沟通同步，避免自己想清楚但团队没跟上。"],
+"1010":["Quiet Strategist","静默谋略家","你擅长独立判断，也关注人的真实需求，适合做深入分析与支持决策。","用户研究、人才测评助理、策略支持、研究咨询助理","深度倾听、分析、洞察","练习公开表达和影响决策。"],
+"1011":["Knowledge Keeper","知识架构师","你能将复杂信息整理成可复用的知识、流程与交付成果。","知识管理、文档管理、培训运营、质量体系助理","结构化整理、标准化、知识沉淀","避免过度追求完整，先交付可用版本。"],
+"1100":["Systems Thinker","系统思考者","你喜欢独立拆解复杂问题，寻找底层规律和更优解。","数据分析、商业分析、软件测试、流程分析","逻辑推理、数据工具、问题拆解","补充业务沟通，避免分析与实际需求脱节。"],
+"1101":["Quality Engineer","品质精进师","你善于独立发现问题，并通过标准和细节提升结果质量。","质量管理、测试工程、财务分析助理、供应链计划","细节敏感、标准意识、严谨执行","不要陷入完美主义，训练优先级判断。"],
+"1110":["Human Insight Analyst","人本洞察者","你能理性分析，也会考虑人的处境，适合研究体验与组织问题。","用户研究、人才发展分析、服务质量分析、教育研究助理","访谈、分析、报告表达","建立可量化指标，提升结论说服力。"],
+"1111":["Execution Designer","交付设计师","你擅长把复杂任务变成清晰流程，持续优化并稳定交付。","运营管理、项目管理助理、流程专员、供应链运营","流程设计、项目管理、持续改进","保持弹性，避免流程僵化。"]
+};
+const questions=[
+["团队遇到一个没人主动接手的任务，你通常会？",["先站出来协调人手并明确目标","先研究任务内容，想清楚方案再行动","观察谁更适合，再提供支持","先列出步骤和截止时间，确保有人交付"],[0,2,1,3]],
+["第一次参加行业活动，你更自然的做法是？",["主动认识新朋友，交换信息","先观察行业和话题，找值得深入了解的人","留意谁需要帮助，适时搭话","提前想好目标对象和交流计划"],[0,1,2,3]],
+["面对一个从未做过的项目，你最兴奋的是？",["认识新伙伴、打开合作机会","研究未知问题，找到新思路","理解参与者需要什么","把目标拆成阶段并完成"],[0,1,2,3]],
+["同事向你求助时，你更常做什么？",["拉上相关的人一起解决","先自己查资料找出原因","耐心听完，帮他理清困难","给出步骤和检查清单"],[0,1,2,3]],
+["你更愿意承担哪种任务？",["对外沟通、拓展合作","独立研究一个新问题","辅导新人、协调团队","把混乱流程整理得井井有条"],[0,1,2,3]],
+["工作中出现新机会但信息不完整，你会？",["先接触相关人，边聊边验证","先搜集资料，判断机会质量","先确认会影响哪些人","先评估资源、时间和交付风险"],[0,1,2,3]],
+["你更容易因为什么感到有成就感？",["促成一次合作或认识关键伙伴","发现别人没注意到的规律","看到同事因为帮助而变好","把复杂任务按计划高质量完成"],[0,1,2,3]],
+["一个会议冷场时，你通常会？",["主动抛话题让大家参与","先想想问题真正卡在哪里","邀请安静的人表达看法","把讨论拉回议程和结论"],[0,1,2,3]],
+["你更喜欢哪种工作环境？",["人和信息流动频繁","有安静时间深入思考","团队互相支持、氛围友好","职责清楚、流程稳定"],[0,1,2,3]],
+["面对客户提出模糊需求，你会先？",["通过交流挖出潜在机会","自己梳理问题并提出假设","了解客户真正担心什么","确认需求、范围和交付标准"],[0,1,2,3]],
+["公司让你优化一个老流程，你更想？",["找相关部门一起讨论新做法","研究其他行业的新模式","先听一线使用者的反馈","逐项排查瓶颈并建立标准"],[0,1,2,3]],
+["做方案时，你更常从哪里开始？",["先找人讨论，碰撞想法","先独立画出逻辑框架","先理解使用者的感受","先明确目标、限制和步骤"],[0,1,2,3]],
+["一个产品反馈不佳，你会？",["联系用户和团队快速讨论方向","分析反馈背后的新机会","关注用户是否被理解和照顾","整理问题优先级，安排修复验证"],[0,1,2,3]],
+["你更享受哪类挑战？",["开拓陌生市场或人脉","解决没有标准答案的问题","改善团队协作体验","提高效率、准确率或稳定性"],[0,1,2,3]],
+["如果可以自由选择学习内容，你会？",["谈判、表达、社交影响力","新技术、新趋势、新领域","沟通心理、团队发展","工具方法、流程和专业技能"],[0,1,2,3]],
+["你发现工作方法可以更好时，会？",["找同事一起试点新方法","自己先做实验验证","先确认改变是否方便他人","制定可复用的改进流程"],[0,1,2,3]],
+["团队意见不一致，你更倾向？",["推动大家形成决定并行动","提出不同假设，重新定义问题","理解各方顾虑，寻找共识","列出标准和事实逐项比较"],[0,1,2,3]],
+["你更愿意对什么负责？",["一个有挑战的增长目标","一个需要深度思考的课题","团队成员的支持与发展","明确的质量、进度和交付指标"],[0,1,2,3]],
+["项目突然偏离计划，你会？",["快速联系相关方重新协调","分析变化带来的新可能","先稳定团队情绪和客户预期","重新排期，明确责任和节点"],[0,1,2,3]],
+["当你需要说服别人时，你通常？",["通过交流建立信任并推动行动","用独立研究和新观点说服","先理解对方在意什么","用数据、标准和步骤说明"],[0,1,2,3]],
+["你更喜欢哪种任务节奏？",["每天有不同的人和新机会","有整块时间探索未知问题","持续支持团队或客户","按清晰计划逐步完成"],[0,1,2,3]],
+["老板只给你一个模糊目标，你会？",["找相关人快速对齐目标","自己研究并提出几种路径","询问团队需要什么支持","拆解成时间表和验收标准"],[0,1,2,3]],
+["面对重复工作，你更可能？",["寻找更多合作和变化","思考有没有完全不同的做法","看看能否让同事更轻松","优化步骤、模板和自动化"],[0,1,2,3]],
+["一个项目需要跨部门协作，你会？",["主动建立联系并推动合作","先弄清整体系统和依赖关系","协调不同部门的实际困难","建立任务表、负责人和里程碑"],[0,1,2,3]],
+["你更擅长处理哪种不确定性？",["陌生人、陌生市场和机会","复杂信息和未知答案","人际关系和团队情绪","流程变化和执行风险"],[0,1,2,3]],
+["当计划被临时打乱，你通常？",["顺势联系资源，寻找新机会","重新思考有没有更好的路径","先照顾受影响的人和协作关系","重新安排优先级和交付时间"],[0,1,2,3]],
+["你希望别人因为什么来找你？",["认识人、谈合作、打开局面","分析问题、提出新方向","协调关系、提供支持","整理流程、保证质量"],[0,1,2,3]],
+["你做决定时最不能缺少？",["关键人的反馈和机会信息","独立思考和探索空间","对相关人员影响的理解","清晰标准和可执行计划"],[0,1,2,3]],
+["你更喜欢怎样的反馈？",["影响力扩大、合作成果增加","思考深度和创新价值被认可","帮助他人、改善体验被看见","质量、效率和目标达成被认可"],[0,1,2,3]],
+["如果让你组织一次活动，你会先？",["邀请关键参与者、拓展合作","构思主题和独特体验","考虑参与者是否舒服方便","制定预算、流程、分工和时间表"],[0,1,2,3]],
+["面对一个新行业，你会？",["先认识从业者，建立信息网络","独立研究产业链和趋势","了解行业服务的人群和需求","整理岗位、技能和进入步骤"],[0,1,2,3]],
+["你更愿意如何解决客户投诉？",["直接沟通，推动问题解决","分析根因，找出系统性问题","先安抚并理解客户感受","按标准流程记录、处理、复盘"],[0,1,2,3]],
+["你最不喜欢哪种工作状态？",["长期独自工作、缺少互动","每天重复同样内容、没有探索","只看指标、不考虑人的感受","目标混乱、责任不清、反复变更"],[0,1,2,3]],
+["你会如何安排一周工作？",["根据新机会灵活调整会面","预留大块时间研究和思考","优先安排需要协作和支持的事","提前规划任务、节点和交付"],[0,1,2,3]],
+["同事提出一个大胆的新点子，你会？",["帮他找到人和资源推动","一起推演可能性和创新点","考虑团队和用户是否能接受","评估成本、步骤和落地风险"],[0,1,2,3]],
+["你更愿意在团队中扮演？",["开拓者和连接者","研究者和问题发现者","协调者和支持者","执行者和质量守门人"],[0,1,2,3]],
+["临近截止日期但还有很多工作，你会？",["协调资源、争取支持","寻找更聪明的新解法","确认团队负担并重新分工","锁定优先级，按节点交付"],[0,1,2,3]],
+["你最想提升的能力是？",["谈判、影响力、关系经营","研究、创造、复杂问题解决","辅导、协调、用户理解","项目管理、流程和专业精度"],[0,1,2,3]],
+["你理想的职业成就更接近？",["拓展市场、促成合作、影响增长","提出新方法、解决难题、创造价值","帮助团队或客户持续变好","建立可靠系统、稳定交付成果"],[0,1,2,3]],
+["选择下一份工作时，你最希望得到？",["更大的人际网络和发展机会","更大的自主空间与新挑战","有意义的协作和助人价值","清晰的成长路径与专业积累"],[0,1,2,3]]
+];
+const cityIndustries={
+"上海":["金融与专业服务","先进制造与汽车","医疗健康与生物医药","贸易与企业服务"],
+"北京":["科技与软件","金融与专业服务","教育与科研","文化传媒"],
+"深圳":["电子信息与硬件","智能制造","跨境贸易与供应链","科技服务"],
+"广州":["商贸与消费品","汽车与制造","物流供应链","医疗健康"],
+"杭州":["电商与数字营销","软件与互联网服务","智能制造","文创与内容"],
+"成都":["软件与游戏","电子信息","消费服务","装备制造"],
+"南京":["软件与信息服务","智能制造","科研教育","医疗健康"],
+"苏州":["先进制造","生物医药","工业自动化","供应链"],
+"武汉":["汽车与光电子","软件与信息技术","工程制造","教育科研"],
+"重庆":["汽车与电子制造","物流供应链","装备制造","消费服务"],
+"其他城市":["本地制造与产业服务","商贸与消费服务","行政运营与专业服务","数字化岗位"]
+};
+const careers=[
+{name:"商务拓展 / BD",tags:["连接","推动","开拓"],edu:["大专","本科","硕士","高中","中专"],exp:"部分岗位接受应届生；行业经验有助于提高竞争力",skills:"客户开发、需求挖掘、谈判、行业研究、CRM",path:"BD专员 → BD经理 → 商务负责人 / 渠道总监",why:"适合擅长建立关系、发现机会并推动合作的人。",sectors:["贸易与企业服务","金融与专业服务","科技服务","商贸与消费品"],growth:"与行业景气度、产品竞争力和个人客户经营能力高度相关。"},
+{name:"销售代表 / 大客户销售",tags:["连接","推动","交付"],edu:["高中","中专","大专","本科","硕士"],exp:"部分行业接受无经验；通常需要沟通与目标意识",skills:"客户沟通、产品理解、需求判断、跟进、谈判",path:"销售代表 → 大客户经理 → 销售主管 → 销售总监",why:"适合愿意主动接触客户、承担目标并通过结果获得反馈的人。",sectors:["贸易与企业服务","先进制造与汽车","电子信息与硬件","医疗健康与生物医药"],growth:"收入弹性较大，但受行业、提成制度、客户资源和市场周期影响。"},
+{name:"客户成功 / 客户运营",tags:["连接","支持","交付"],edu:["大专","本科","硕士"],exp:"部分企业接受应届生；服务或运营经验可迁移",skills:"客户沟通、产品培训、问题跟进、续约意识、数据记录",path:"客户成功专员 → 客户成功经理 → 客户运营负责人",why:"适合愿意长期维护客户关系、协调问题并推动客户获得成果的人。",sectors:["科技服务","软件与互联网服务","金融与专业服务","企业服务"],growth:"企业订阅服务和客户留存需求会影响岗位机会，需持续提升产品能力。"},
+{name:"招聘 / 人才顾问",tags:["连接","支持","探索"],edu:["大专","本科","硕士"],exp:"招聘助理、猎头顾问助理等岗位可作为入口",skills:"沟通访谈、简历筛选、岗位理解、人才寻访",path:"招聘助理 → 招聘专员 → 招聘经理 / 人才顾问",why:"适合喜欢理解人、建立联系并帮助人才与岗位匹配的人。",sectors:["金融与专业服务","科技与软件","企业服务","教育与科研"],growth:"招聘需求受企业扩张和经济周期影响，专业行业理解很重要。"},
+{name:"市场 / 品牌专员",tags:["创想","推动","探索"],edu:["大专","本科","硕士"],exp:"作品集、实习和项目经历能弥补部分经验不足",skills:"市场调研、文案、活动策划、传播复盘",path:"市场专员 → 品牌 / 市场经理 → 市场负责人",why:"适合愿意探索新表达、推动传播项目并关注市场反馈的人。",sectors:["文化传媒","电商与数字营销","商贸与消费品","科技服务"],growth:"数字营销能力、内容策略与数据分析将影响长期竞争力。"},
+{name:"内容策划 / 新媒体运营",tags:["创想","支持","探索"],edu:["高中","中专","大专","本科","硕士"],exp:"作品集与账号实践可作为重要入行证明",skills:"选题、文案、短视频策划、平台运营、数据复盘",path:"内容运营 → 内容策划 / 主编 → 内容负责人",why:"适合关注人的需求、善于提出新内容并持续试验的人。",sectors:["电商与数字营销","文化传媒","文创与内容","消费服务"],growth:"平台规则变化快，需建立内容策略、商业化和数据能力。"},
+{name:"活动 / 项目执行",tags:["连接","支持","交付"],edu:["高中","中专","大专","本科"],exp:"助理或执行岗位可从实习、项目经验进入",skills:"供应商协调、流程管理、预算、现场执行",path:"项目执行 → 项目经理 → 项目总监",why:"适合善于协调多人需求、关注体验并确保节点落地的人。",sectors:["文化传媒","商贸与消费品","企业服务","消费服务"],growth:"可向项目管理、品牌活动、会展和运营管理发展。"},
+{name:"产品助理 / 产品运营",tags:["创想","推动","交付"],edu:["本科","硕士","大专"],exp:"应届生可从产品助理、产品运营或项目助理切入",skills:"需求分析、竞品研究、原型、文档、数据指标",path:"产品助理 → 产品经理 → 产品负责人",why:"适合把模糊问题转成需求、协调资源并推动产品改进的人。",sectors:["科技与软件","软件与互联网服务","电子信息与硬件"],growth:"重视行业知识、数据能力和复杂协作，初级岗位竞争可能较强。"},
+{name:"用户研究 / 市场研究助理",tags:["专注","创想","支持"],edu:["本科","硕士"],exp:"研究方法、作品集和项目经历重要；部分岗位偏好相关专业",skills:"访谈、问卷、资料研究、洞察提炼、报告",path:"研究助理 → 研究员 → 研究负责人",why:"适合愿意理解人和市场、从信息中提炼洞察的人。",sectors:["科技与软件","金融与专业服务","消费品","教育与科研"],growth:"需掌握研究方法与数据分析，纯资料整理类工作更容易被自动化。"},
+{name:"数据分析助理",tags:["专注","精进","交付"],edu:["本科","硕士","大专"],exp:"需用项目证明Excel、SQL或BI能力；专业要求因岗位而异",skills:"Excel、SQL、可视化、统计基础、业务理解",path:"数据助理 → 数据分析师 → 分析负责人",why:"适合喜欢拆解问题、寻找规律并以证据支持决策的人。",sectors:["科技与软件","金融与专业服务","电商与数字营销","先进制造"],growth:"数据工具和业务理解并重，需持续学习自动化与AI分析工具。"},
+{name:"软件测试 / 质量保障",tags:["专注","精进","交付"],edu:["大专","本科","硕士"],exp:"测试基础、项目实践和工具能力可作为入门证明",skills:"测试用例、缺陷管理、逻辑分析、自动化基础",path:"测试工程师 → 自动化测试 / 测试负责人",why:"适合细致、逻辑清晰、愿意系统发现问题并验证结果的人。",sectors:["科技与软件","软件与互联网服务","电子信息与硬件"],growth:"基础重复测试自动化程度提升，建议发展自动化、性能或质量工程能力。"},
+{name:"运营专员 / 业务运营",tags:["精进","支持","交付"],edu:["高中","中专","大专","本科"],exp:"适合从运营助理、业务助理等岗位进入",skills:"Excel、流程跟进、跨部门协作、数据记录",path:"运营专员 → 运营主管 → 运营经理",why:"适合重视流程、能支持团队并把日常工作稳定推进的人。",sectors:["电商与数字营销","商贸与消费品","物流供应链","企业服务"],growth:"建议从事务执行升级到数据、流程优化和业务经营。"},
+{name:"供应链 / 采购助理",tags:["精进","推动","交付"],edu:["大专","本科","硕士"],exp:"采购助理、计划助理、跟单等岗位可作为入口",skills:"Excel、供应商沟通、成本意识、订单与库存管理",path:"采购 / 计划助理 → 采购专员 → 供应链经理",why:"适合协调资源、重视标准并关注成本、进度和交付的人。",sectors:["先进制造","智能制造","物流供应链","汽车与制造"],growth:"制造业数字化与全球供应链变化带来技能升级需求。"},
+{name:"行政 / 人事运营",tags:["精进","支持","交付"],edu:["高中","中专","大专","本科"],exp:"部分岗位接受无经验，重视细致、服务和办公软件能力",skills:"Office、文档流程、沟通协调、员工服务",path:"行政 / 人事助理 → 专员 → 行政 / HR运营主管",why:"适合关注团队体验、做事有条理并能稳定支持组织的人。",sectors:["企业服务","金融与专业服务","先进制造","教育与科研"],growth:"事务型工作会受到自动化影响，建议向员工体验、HR系统或流程管理发展。"},
+{name:"财务 / 会计助理",tags:["专注","精进","交付"],edu:["大专","本科","硕士"],exp:"通常需要财会相关知识；证书和实操经验有帮助",skills:"会计基础、Excel、财务软件、凭证与报表",path:"会计助理 → 会计 / 财务分析 → 财务主管",why:"适合重视准确、规则和数据细节的人。",sectors:["金融与专业服务","先进制造","商贸与消费品","企业服务"],growth:"基础核算自动化提升，需向分析、税务、内控等方向进阶。"},
+{name:"质量 / 工艺助理",tags:["专注","精进","支持"],edu:["中专","大专","本科"],exp:"制造现场、质量检验或工艺助理可作为入口",skills:"质量工具、标准文件、现场沟通、问题分析",path:"质量 / 工艺助理 → 工程师 → 质量 / 工艺主管",why:"适合关注细节、遵循标准并帮助团队减少问题的人。",sectors:["先进制造","智能制造","汽车与制造","电子信息与硬件"],growth:"自动化与质量体系能力会影响成长空间，专业技能积累重要。"},
+{name:"培训 / 学习发展助理",tags:["连接","支持","探索"],edu:["大专","本科","硕士"],exp:"培训执行、课程运营或助理岗位可作为入口",skills:"课程组织、表达、需求调研、学习项目运营",path:"培训助理 → 培训专员 → 学习发展经理",why:"适合乐于支持他人成长、协调资源并设计学习体验的人。",sectors:["企业服务","金融与专业服务","教育与科研","科技与软件"],growth:"需从活动执行走向人才发展、课程设计和效果评估。"}
+];
+const questionsByAxis=[0,1,2,3];
+let answers=Array(40).fill(null),index=0,profile={};
+function show(id){["home","profile","quiz","report"].forEach(x=>document.getElementById(x).classList.toggle("hidden",x!==id));window.scrollTo(0,0)}
+function goHome(){show("home")}
+function showProfile(){show("profile")}
+function startQuiz(){profile={edu:document.getElementById("edu").value,major:document.getElementById("major").value,city:document.getElementById("city").value,exp:+document.getElementById("exp").value,status:document.getElementById("status").value,salary:+document.getElementById("salary").value||null,skills:document.getElementById("skills").value,priority:document.getElementById("priority").value};index=0;show("quiz");renderQ()}
+function renderQ(){let q=questions[index];document.getElementById("counter").textContent=(index+1)+" / 40";document.getElementById("qnum").textContent="QUESTION "+String(index+1).padStart(2,"0");document.getElementById("qtitle").textContent=q[0];document.getElementById("progress").style.width=((index+1)/40*100)+"%";let opts=document.getElementById("options");opts.innerHTML="";q[1].forEach((s,j)=>{let b=document.createElement("button");b.className="opt"+(answers[index]===j?" selected":"");b.innerHTML=s;b.onclick=()=>{answers[index]=j;renderQ()};opts.appendChild(b)});document.getElementById("prev").disabled=index===0;document.getElementById("next").disabled=answers[index]===null;document.getElementById("next").textContent=index===39?"生成我的职业报告 →":"下一题 →"}
+function prevQ(){if(index>0){index--;renderQ()}}
+function nextQ(){if(answers[index]===null)return;if(index<39){index++;renderQ()}else generateReport()}
+function axisScores(){let scores=[0,0,0,0];questions.forEach((q,i)=>{let selected=answers[i];let axis=q[2][selected];scores[axis]+=1});return scores}
+function buildCode(scores){return scores.map(v=>v>=5?0:1).join("")}
+function eligible(c){let e=profile.edu;return c.edu.includes(e)||e==="博士"&&c.edu.includes("硕士")||e==="初中及以下"&&["销售代表 / 大客户销售","内容策划 / 新媒体运营","活动 / 项目执行","运营专员 / 业务运营","行政 / 人事运营"].includes(c.name)}
+function scoreCareer(c,code,scores){
+ let connect=scores[0]>=5,create=scores[1]>=5,push=scores[2]>=5,explore=scores[3]>=5;
+ let tags=c.tags;let fit=50;
+ if((connect&&tags.includes("连接"))||(!connect&&tags.includes("专注")))fit+=9;
+ if((create&&tags.includes("创想"))||(!create&&tags.includes("精进")))fit+=9;
+ if((push&&tags.includes("推动"))||(!push&&tags.includes("支持")))fit+=8;
+ if((explore&&tags.includes("探索"))||(!explore&&tags.includes("交付")))fit+=7;
+ if(eligible(c))fit+=7;else fit-=9;
+ if(profile.exp===0&&/助理|专员|代表/.test(c.name))fit+=5;
+ if(profile.exp>=3&&/经理|顾问|分析/.test(c.name))fit+=3;
+ if(profile.major.includes("计算机")&&/数据|软件|产品/.test(c.name))fit+=6;
+ if(profile.major.includes("经管")&&/销售|商务|市场|采购|财务/.test(c.name))fit+=5;
+ if(profile.priority==="快速就业"&&/助理|专员|代表/.test(c.name))fit+=5;
+ if(profile.priority==="收入增长"&&/销售|商务|市场/.test(c.name))fit+=4;
+ if(profile.priority==="稳定性"&&/财务|质量|行政|供应链/.test(c.name))fit+=4;
+ if(profile.priority==="长期成长"&&/数据|产品|软件|供应链/.test(c.name))fit+=4;
+ let sector=(cityIndustries[profile.city]||cityIndustries["其他城市"]).some(s=>c.sectors.some(t=>s.includes(t)||t.includes(s)||s.split("与").some(k=>t.includes(k))));
+ if(sector)fit+=4;
+ return Math.max(42,Math.min(96,fit));
+}
+function generateReport(){
+ let scores=axisScores(),code=buildCode(scores),a=archetypes[code],total=scores.reduce((x,y)=>x+y,0);
+ let scored=careers.map(c=>({c,fit:scoreCareer(c,code,scores)})).sort((x,y)=>y.fit-x.fit);
+ let top=scored.slice(0,3);let alt=scored.slice(3).sort((x,y)=>eligible(y.c)-eligible(x.c))[0];
+ let title=`${a[1]} · ${a[0]}`;
+ let axisHtml=axes.map((ax,i)=>{let pct=Math.round(scores[i]/10*100);return `<div class="barrow"><span>${ax.name}</span><div class="bar"><i style="width:${pct}%"></i></div><b>${scores[i]}/10</b></div><div class="muted" style="margin:-7px 0 4px 120px">${scores[i]>=5?ax.a:ax.b} · ${scores[i]>=5?ax.aDesc:ax.bDesc}</div>`}).join("");
+ let careerHtml=top.map((o,i)=>careerCard(o.c,o.fit,i)).join("");
+ let skillText=profile.skills?`你已填写的技能：${escapeHtml(profile.skills)}。建议把它们转化为项目成果和简历证据。`:"先盘点已有技能，尤其是办公软件、沟通、数据处理、行业知识和可展示的项目成果。";
+ document.getElementById("reportContent").innerHTML=`
+ <div class="resulthead"><div class="typecode">YOUR WORK ARCHETYPE · ${code.toUpperCase()}</div><div class="typehead">${title}</div><p>${a[2]}</p><div class="tag">目标城市：${profile.city}</div><div class="tag">学历：${profile.edu}</div><div class="tag">状态：${profile.status}</div><h3>你的工作驱动力</h3><div class="bars">${axisHtml}</div></div>
+ <div class="panel" style="margin-top:16px"><h2>你的优势与提醒</h2><div class="careergrid"><div class="mini"><b>优势关键词</b>${a[4]}</div><div class="mini"><b>需要留意</b>${a[5]}</div></div><p class="muted">这是一种工作偏好画像，不是能力定论。你可以通过训练发展任何一项能力。</p></div>
+ <h2 class="section-title">为你筛选的三份职业</h2><p class="muted">按工作风格、入行条件、城市产业方向和个人目标进行规则匹配。分数是模型内相对匹配分，不是就业成功概率。</p>${careerHtml}
+ <div class="panel"><h2>你的求职行动路线</h2><ol><li><b>第1周：盘点证据。</b> ${skillText}为每项能力准备一个真实案例。</li><li><b>第2周：补齐岗位技能。</b>从三份推荐中选一份主攻，研究10条真实招聘JD，统计重复出现的技能。</li><li><b>第3周：制作求职材料。</b>围绕目标岗位改写简历，补一个能展示能力的小项目或作品。</li><li><b>第4周：小规模验证。</b>投递目标岗位、记录反馈，按面试结果调整岗位方向。</li></ol><p class="muted">建议每周复盘：投递数、回复率、面试反馈、技能缺口。不要只凭测试结果做辞职或转行决定。</p></div>
+ <div class="notice"><b>关于薪资和城市数据：</b>当前为离线MVP，没有连接实时招聘平台，因此不显示未经核验的试用期/转正薪资。正式数据接口接入后，将按城市、岗位、学历、经验展示招聘样本、薪资区间、发布时间和原始链接；招聘信息未披露试用工资时会明确标记“未公开”。</div>
+ <div class="panel"><h2>你的资料摘要</h2><div class="careergrid"><div class="mini"><b>专业方向</b>${escapeHtml(profile.major)}</div><div class="mini"><b>工作经验</b>${["无经验 / 应届生","不足1年","1-3年","3-5年","5年以上"][profile.exp]}</div><div class="mini"><b>期望月薪</b>${profile.salary?profile.salary.toLocaleString()+"元":"未填写"}</div><div class="mini"><b>优先目标</b>${escapeHtml(profile.priority)}</div></div></div>`;
+ show("report");
+}
+function careerCard(c,fit,i){let labels=["最适合你的方向","较容易切入的方向","值得长期培养的方向"];return `<article class="career"><div class="typecode">RECOMMENDATION 0${i+1} · ${labels[i]}</div><h3>${c.name}</h3><div class="score" style="font-size:27px">${fit}<small style="font-size:13px;color:#777"> / 100 匹配分</small></div><p>${c.why}</p><div>${c.tags.map(t=>`<span class="tag">${t}</span>`).join("")}</div><div class="careergrid"><div class="mini"><b>学历参考</b>${c.edu.join("、")}（具体以企业JD为准）</div><div class="mini"><b>经验参考</b>${c.exp}</div><div class="mini"><b>核心技能</b>${c.skills}</div><div class="mini"><b>成长路线</b>${c.path}</div><div class="mini"><b>城市产业关联</b>${(cityIndustries[profile.city]||cityIndustries["其他城市"]).join("、")}</div><div class="mini"><b>前景观察</b>${c.growth}</div></div><p class="muted"><b>接下来做什么：</b>在目标城市搜索“${profile.city} ${c.name}”，优先查看近30天发布的岗位；对照至少10条JD，记录学历、经验、技能、薪资披露情况。</p></article>`}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function shareReport(){let text=`我的职业工作风格：${document.querySelector(".typehead")?.textContent||"Career Compass"}。我通过职业MBTI完成了40道工作情境题，生成了三份职业方向建议。`;if(navigator.share)navigator.share({title:"我的职业探索报告",text}).catch(()=>{});else if(navigator.clipboard)navigator.clipboard.writeText(text).then(()=>alert("报告摘要已复制"));else alert("当前浏览器不支持分享，请使用打印保存PDF。")}
+function restart(){answers=Array(40).fill(null);index=0;show("profile")}
+function renderTypes(){document.getElementById("typePreview").innerHTML=Object.entries(archetypes).map(([k,v])=>`<div class="typeitem"><b>${v[1]}</b><span>${v[0]}</span></div>`).join("")}
+renderTypes();
+// API integration contract: configure a same-origin endpoint in a future hosted build.
+// Expected GET /api/v1/jobs?city=Shanghai&keyword=BD&education=college&experience=0
+// Response: {updated_at,source_count,jobs:[{title,company,city,education,experience,probation_salary,regular_salary,salary_period,published_at,source_name,source_url,verified_at}]}
+// Never invent missing salary fields; null means "not disclosed".
+</script>
+</body></html>
